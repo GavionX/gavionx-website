@@ -240,6 +240,10 @@ address { font-style: normal; }
 .row-copy h3 { font-size: clamp(1.250rem, 2.400vw, 1.700rem); letter-spacing: .01em; }
 .row-copy p { color: var(--muted); margin-bottom: 24px; }
 
+/* ThreatBeaconX section */
+.tbx-media { background: #000; border-color: var(--ink-line); height: auto; padding: 0; overflow: hidden; }
+.tbx-copy p, .tbx-copy .ticks { color: #a9b6c8; }
+
 /* Counters */
 .stats {
   background:
